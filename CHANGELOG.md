@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-29
+
+### Changed
+- Sorted `ed_models.__all__` alphabetically and exported `__version__` (`FAC-01`, `#11`).
+- Added `test_facade_invariants_fac01_fac10()` in `tests/unit/test_facade.py` (`#11`).
+
+### Removed
+- Deleted unused `src/ed_models/adapters/driving/cli_health.py` stub and `Container.build_cli_health_adapter()` (`FAC-10`, `#11`).
+
 ## [0.2.1] - 2026-11-01
 
 ### Fixed
