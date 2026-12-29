@@ -49,43 +49,33 @@ def create_domain_facade() -> EliteDomainFacade:
 
 
 __all__ = [
-    # Facade & Factory
-    "EliteDomainFacade",
-    "create_domain_facade",
+    "Allegiance",
+    "CommodityEntity",
     "Container",
-    # Ships & Modules
+    "Coordinates3D",
+    "EliteDomainFacade",
+    "EngineerEntity",
+    "EngineeringBlueprint",
+    "ExperimentalEffect",
+    "FactionState",
+    "Government",
+    "JournalEvent",
+    "JumpCalculationParameters",
+    "JumpCalculationResult",
+    "MinorFactionPresence",
+    "PlanetaryBody",
     "ShipHull",
     "ShipModule",
-    # Commodities
-    "CommodityEntity",
-    # Telemetry & Status
+    "StarBody",
     "StatusFlags",
     "StatusFlags2",
     "StatusTelemetry",
-    # Celestial Bodies
-    "Coordinates3D",
-    "StarBody",
-    "PlanetaryBody",
-    # Engineering
-    "EngineeringBlueprint",
-    "ExperimentalEffect",
-    "EngineerEntity",
-    # Odyssey
     "SuitEntity",
     "SuitWeaponEntity",
-    # Flight Physics
-    "JumpCalculationParameters",
-    "JumpCalculationResult",
-    # Factions & BGS
-    "MinorFactionPresence",
-    "Allegiance",
-    "Government",
-    "FactionState",
-    # Interop Formats
     "TradeDangerousMarketRecord",
+    "__version__",
+    "create_domain_facade",
     "format_trade_dangerous",
-    "serialize_coriolis_loadout",
-    # Journal Events
-    "JournalEvent",
     "parse_journal_event",
+    "serialize_coriolis_loadout",
 ]

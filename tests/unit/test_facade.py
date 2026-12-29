@@ -161,3 +161,15 @@ def test_facade_pure_math_and_interop() -> None:
     coriolis_str = facade.serialize_coriolis({"ship": "Python", "components": {}})
     assert isinstance(coriolis_str, str)
     assert len(coriolis_str) > 0
+
+
+def test_facade_invariants_fac01_fac10() -> None:
+    """FAC-01 & FAC-10: __all__ is sorted, exports __version__, and has no cli_health stub."""
+    from pathlib import Path
+
+    import ed_models
+
+    assert "__version__" in ed_models.__all__
+    assert ed_models.__all__ == sorted(ed_models.__all__)
+    cli_health = Path(ed_models.__file__).parent / "adapters" / "driving" / "cli_health.py"
+    assert not cli_health.exists()
