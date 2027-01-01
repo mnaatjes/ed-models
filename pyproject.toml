@@ -72,3 +72,6 @@ replace = "## [Unreleased]\n\n## [{new_version}] - 2026-11-01"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ed_models"]
+
+[tool.uv.workspace]
+members = ["tools/*"]

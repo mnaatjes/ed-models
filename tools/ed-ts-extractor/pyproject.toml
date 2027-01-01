@@ -1,0 +1,18 @@
+[project]
+name = "ed-ts-extractor"
+version = "0.1.0"
+description = "TypeScript AST/interface extractor emitting canonical ed-models IR JSON"
+requires-python = ">=3.12"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+ed-ts-extract = "ed_ts_extractor.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ed_ts_extractor"]

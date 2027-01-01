@@ -1,0 +1,5 @@
+# Human-in-the-Loop (HitL) curation locks for ed-models (RFC 0001 / ENF-SDD-11).
+# Keys under `model_overrides` must match "<ModelName>.<FieldName>" or "<ModelName>"
+# present in enabled data/derived/**/models.json or rules/custom_models.yaml.
+model_overrides: {}
+catalog_overrides: {}

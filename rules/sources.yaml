@@ -1,0 +1,27 @@
+sources:
+  kayahr_ed_journal:
+    source_type: ts_ast
+    enabled: true
+    staged_path: .local/staged/ed-journal/src/main/events
+    fallback_local_path: /home/michael/src/github.com/kayahr/ed-journal/src/main/events
+    upstream_repo: https://github.com/kayahr/ed-journal
+    upstream_ref: d16336a0f97e75362c8e54581ed8f5d9cda28a0f
+    output_ir: data/derived/ed_journal/models.json
+
+  catalogs:
+    source_type: static_repo
+    enabled: true
+    staged_paths:
+      eddi: .local/staged/EDDI
+      edmc: .local/staged/EDMarketConnector
+    fallback_local_paths:
+      eddi: /home/michael/src/github.com/EDCD/EDDI
+      edmc: /home/michael/src/github.com/mnaatjes/EDMarketConnector
+    upstream_repos:
+      eddi:
+        repo: https://github.com/EDCD/EDDI
+        ref: d3b964ea7c8bb959ad6537f55b308f293a326905
+      edmc:
+        repo: https://github.com/mnaatjes/EDMarketConnector
+        ref: 6441389a740cb04d99842f9db75d36df405d2c1d
+    output_ir: data/derived/catalogs/models.json
