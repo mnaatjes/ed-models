@@ -1,19 +1,8 @@
-"""Base journal event model.
+"""Base journal event model composed from generated SDD output.
 
-Governed by ADR 0001, ADR 0002, and SDD-004.
+Governed by ADR 0001, ADR 0002, and RFC 0001.
 """
 
-from dataclasses import dataclass
-from datetime import datetime
+from ed_models._generated.events.models import JournalEvent
 
-
-@dataclass(slots=True, kw_only=True)
-class JournalEvent:
-    """Base dataclass shared by all Frontier Player Journal events.
-
-    All events must declare slots=True and kw_only=True to prevent inheritance field
-    ordering conflicts (RISK-03) and minimize memory footprint (RISK-04).
-    """
-
-    timestamp: datetime | str
-    event: str
+__all__ = ["JournalEvent"]

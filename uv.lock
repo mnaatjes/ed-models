@@ -6,6 +6,15 @@ resolution-markers = [
     "python_full_version < '3.15'",
 ]
 
+[manifest]
+members = [
+    "ed-catalog-extractor",
+    "ed-corpus-miner",
+    "ed-model-compiler",
+    "ed-models",
+    "ed-ts-extractor",
+]
+
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
@@ -269,6 +278,39 @@ wheels = [
 ]
 
 [[package]]
+name = "ed-catalog-extractor"
+version = "0.1.0"
+source = { editable = "tools/ed-catalog-extractor" }
+dependencies = [
+    { name = "pyyaml" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyyaml", specifier = ">=6.0" }]
+
+[[package]]
+name = "ed-corpus-miner"
+version = "0.1.0"
+source = { editable = "tools/ed-corpus-miner" }
+dependencies = [
+    { name = "pyyaml" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyyaml", specifier = ">=6.0" }]
+
+[[package]]
+name = "ed-model-compiler"
+version = "0.1.0"
+source = { editable = "tools/ed-model-compiler" }
+dependencies = [
+    { name = "pyyaml" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyyaml", specifier = ">=6.0" }]
+
+[[package]]
 name = "ed-models"
 version = "0.2.3"
 source = { editable = "." }
@@ -297,6 +339,17 @@ requires-dist = [
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.7.3" },
 ]
 provides-extras = ["dev"]
+
+[[package]]
+name = "ed-ts-extractor"
+version = "0.1.0"
+source = { editable = "tools/ed-ts-extractor" }
+dependencies = [
+    { name = "pyyaml" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyyaml", specifier = ">=6.0" }]
 
 [[package]]
 name = "filelock"

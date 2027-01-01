@@ -1,0 +1,14 @@
+# Optional standalone generated models declared directly without an upstream scrape.
+models:
+  - name: GameModeChange
+    category: startup
+    module: game_mode_change
+    parent_class: JournalEvent
+    docstring: "Written when game mode switches or loads."
+    fields:
+      - name: GameMode
+        type_annotation: str
+        is_optional: false
+        default_value: '"MainGame"'
+        docstring: "Active Elite Dangerous game mode."
+    nested_classes: []
