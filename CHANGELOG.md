@@ -7,7 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.2.3] - 2026-11-01
+## [0.3.0] - 2027-01-01
+
+### Added
+
+- Implemented Pattern B Spec-Driven model and catalog pipeline (`RFC 0001`, `#16`, `#17`).
+- Added `uv` workspace packages `tools/ed-ts-extractor/`, `tools/ed-catalog-extractor/`, `tools/ed-corpus-miner/` (`.db`/`.jsonl`), and `tools/ed-model-compiler/` (`build`/`check`/`status` with `--json`/`-V`, `#17`).
+- Added `rules/{sources,overrides,custom_models}.yaml`, committed `data/derived/{ed_journal,catalogs}/models.json` IRs with SHA-256 `input_fingerprints`, and `docs/how-to/compile_models_and_catalogs.md` (`#16`, `#17`).
+- Added `src/ed_models/_generated/`, `tests/architecture/{test_sdd_invariants,test_wheel_isolation}.py`, and `.github/workflows/sdd_invariants.yml` (`#17`).
+
+### Changed
+
+- Refactored `core/domain/events/{base,parser}.py` and `adapters/driven/static_catalogs/{ships,commodities,modules}_catalog.py` to compose from `src/ed_models/_generated/` (`#17`).
+
+### Removed
+
+- Removed legacy `scripts/extract_models.py` and `scripts/compile_catalogs.py` (`#17`).
 
 ## [0.2.3] - 2026-12-30
 
