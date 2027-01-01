@@ -90,11 +90,12 @@ Extractors are organized by **source-type (format)** rather than per upstream re
 
 During migration, a `python_ast` reader inspects existing `src/ed_models/core/domain/events/` and `src/ed_models/adapters/driven/static_catalogs/` into `.local/baseline_models.json` to diff against `data/derived/` and prove **zero models or fields are lost**. Once migrated, `src/ed_models/_generated/` is strictly an **output** (`ENF-SDD-07` acyclic DAG) and never feeds back into the compiler.
 
-### 2.4 HitL Curation Locks (`rules/`)
+### 2.4 HitL Curation Locks & Source Control (`rules/`)
 
-- **`rules/sources.yaml`:** Declares each upstream `source_id`, its `source_type` (`ts_ast`, `static_repo`, `sqlite`, `jsonl`), and `.local/staged/` path.
+- **`rules/sources.yaml`:** Declares each upstream `source_id`, `source_type` (`ts_ast`, `static_repo`, `sqlite`, `jsonl`), `enabled` (`true` | `false`), `.local/staged/` path, and pinned `upstream_repo` + `upstream_ref` (commit SHA) or file `sha256`. Because committed `data/derived/<source_id>/models.json` snapshots are the sole build/CI inputs, upstream changes never break `ed-models` until an operator explicitly re-extracts a newer ref.
 - **`rules/overrides.yaml`:** Human-in-the-Loop (HitL) lock resolving field name collisions, type overrides, and cross-stream precedence (`ENF-SDD-11`).
-- **`gate.py`:** Validates every override key in `rules/overrides.yaml` against `data/derived/**/models.json` and fails fast on stale or unknown keys.
+- **`rules/custom_models.yaml` *(Optional)*:** Allows declaring individual generated models directly without an upstream repo or `.db`/`.jsonl` scrape (while one-off models with custom behavior can still be hand-written in `src/ed_models/core/domain/` per `ENF-SDD-12`).
+- **`gate.py`:** Validates every override key in `rules/overrides.yaml` against enabled `data/derived/**/models.json` (and `rules/custom_models.yaml`), failing fast on stale keys or dangling overrides left behind when a source is set to `enabled: false`.
 
 ### 2.5 Zero-Breakage Runtime Composition (`ENF-SDD-12`)
 
