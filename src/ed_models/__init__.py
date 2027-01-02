@@ -9,6 +9,10 @@ from __future__ import annotations
 from ed_models.adapters.driving.facade import EliteDomainFacade
 from ed_models.bootstrap.container import Container
 from ed_models.core.domain.bodies import PlanetaryBody, StarBody
+from ed_models.core.domain.catalogs.localisation import (
+    resolve_canonical_keys,
+    resolve_display_name,
+)
 from ed_models.core.domain.commodities.commodity import CommodityEntity
 from ed_models.core.domain.engineering import (
     EngineerEntity,
@@ -77,5 +81,7 @@ __all__ = [
     "create_domain_facade",
     "format_trade_dangerous",
     "parse_journal_event",
+    "resolve_canonical_keys",
+    "resolve_display_name",
     "serialize_coriolis_loadout",
 ]

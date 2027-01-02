@@ -49,18 +49,21 @@ uv run ed-ts-extract build --source kayahr_ed_journal
 # Static catalog repositories (e.g., EDDI / EDMarketConnector)
 uv run ed-catalog-extract build --source catalogs
 
+# Canonical-key localisation catalog (overrides + FDevIDs/EDMC + data/seed/canonical_key_catalog.json + EDDI)
+uv run ed-catalog-extract build --source localisation
+
 # Empirical captures (.db SQLite or .jsonl logs)
 uv run ed-corpus-mine build --source harness_capture
 ```
 
-Each command updates `data/derived/<source_id>/models.json`.
+Each command updates `data/derived/<source_id>/models.json` (or `data/derived/catalogs/localisation.json` for `localisation`).
 
 ---
 
 ## 3. Lock Human Overrides in `rules/overrides.yaml`
 
-1. Inspect the generated review summary in `docs/reference/derived/` to spot field collisions, type mismatches, or cross-stream conflicts.
-2. Record your resolution in `rules/overrides.yaml`.
+1. Inspect the generated review summary in `docs/reference/derived/` (and `.local/reports/localisation_conflicts.json` for multi-source label disagreements) to spot field collisions, type mismatches, or cross-stream conflicts.
+2. Record your resolution in `rules/overrides.yaml` (`model_overrides`, `catalog_overrides`, or `localisation_overrides`).
 3. `ed-model-compile` validates every key in `rules/overrides.yaml` against `data/derived/` and fails if an override key does not match any known model or field.
 
 ---

@@ -17,6 +17,7 @@ It contains **zero network transport, zero filesystem I/O, and zero third-party 
     - `domain/commodities/`: Canonical trade goods, rare allocations, and category taxonomies.
     - `domain/factions/`: Minor faction presence and BGS political states.
     - `domain/status/`: Cockpit telemetry unpackers (`StatusFlags`, `StatusFlags2`).
+    - `domain/catalogs/`: Stateless canonical-key forward/reverse resolution (`resolve_display_name`, `resolve_canonical_keys`) backed by `_generated/catalogs/localisation.py`.
     - `domain/interop/`: Pure in-memory serializers (`TradeDangerousMarketRecord`, Coriolis JSON).
     - `domain/events/`: Polymorphic event hierarchy partitioned 1:1 across official Frontier Journal Chapters 2–13 (`startup`, `travel`, `combat`, `exploration`, `trade`, `station`, `powerplay`, `squadrons`, `carrier`, `odyssey`, `other`). All events declare `kw_only=True`.
   - `core/ports/`: Abstract boundary contracts (`typing.Protocol` with `@typing.runtime_checkable`).

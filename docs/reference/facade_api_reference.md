@@ -103,3 +103,16 @@ All lookup methods operate against pre-compiled static in-memory dictionaries wi
 * **`serialize_coriolis(loadout: dict[str, Any]) -> str`**
   * **Parameters:** `loadout` (dict[str, Any]) — Ship outfitting loadout dictionary.
   * **Returns:** URL-safe base64 gzip-compressed hash string matching Coriolis.io specifications.
+
+---
+
+## 5. Pillar 4: Canonical-Key Localisation Resolution
+
+* **`get_display_name(key: str, *, localised: str | None = None) -> str`** (also exported at package root as `ed_models.resolve_display_name`)
+  * **Parameters:**
+    * `key` (str): Raw canonical key (`"$economy_Industrial;"`, `"$npc_name_decorate:#name=Duke Kordus;"`, `"viper"`).
+    * `localised` (str | None): Optional live `*_Localised` companion string.
+  * **Returns:** Human-readable display label following the 4-tier precedence (`localised` > generated `CANONICAL_KEY_LABELS` > decorated template extraction > case-insensitive catalog fallback > raw `key`).
+* **`get_canonical_keys(label: str) -> tuple[str, ...]`** (also exported at package root as `ed_models.resolve_canonical_keys`)
+  * **Parameters:** `label` (str) — Human-readable display label (case-insensitive).
+  * **Returns:** Tuple of matching canonical keys ordered by reconciliation priority and frequency (empty tuple if unknown).

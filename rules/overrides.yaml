@@ -3,3 +3,4 @@
 # present in enabled data/derived/**/models.json or rules/custom_models.yaml.
 model_overrides: {}
 catalog_overrides: {}
+localisation_overrides: {}

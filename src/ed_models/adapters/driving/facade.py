@@ -8,6 +8,10 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from ed_models.core.domain.catalogs.localisation import (
+    resolve_canonical_keys,
+    resolve_display_name,
+)
 from ed_models.core.domain.commodities.commodity import CommodityEntity
 from ed_models.core.domain.engineering.blueprint import (
     EngineeringBlueprint,
@@ -148,3 +152,16 @@ class EliteDomainFacade:
     def serialize_coriolis(self, loadout: dict[str, Any]) -> str:
         """Compresses and encodes a ship loadout for Coriolis URL hashes."""
         return serialize_coriolis_loadout(loadout)
+
+    def get_display_name(
+        self,
+        key: str,
+        *,
+        localised: str | None = None,
+    ) -> str:
+        """Resolves a canonical key to its human-readable display label."""
+        return resolve_display_name(key, localised=localised)
+
+    def get_canonical_keys(self, label: str) -> tuple[str, ...]:
+        """Reverse-resolves a human-readable display label to canonical key(s)."""
+        return resolve_canonical_keys(label)
