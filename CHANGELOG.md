@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2027-01-02
+
+### Added
+
+- Authored `ADR 0009` and `SDD-009` specifying `ed-models` as the fleet SSoT for canonical-key localisation (`#18`).
+- Added `LocalisationSourcePort` and 5 extractor adapters (`OverridesYamlAdapter`, `FDevIdsCsvAdapter`, `EdmcLookupAdapter`, `CanonicalCatalogJsonAdapter`, `EddiResourceAdapter`) with priority + frequency reconciliation (`#19`).
+- Seeded `data/seed/canonical_key_catalog.json` (`733` keys) and generated `data/derived/catalogs/localisation.json` + `src/ed_models/_generated/catalogs/localisation.py` (`CANONICAL_KEY_LABELS`, `LABEL_TO_CANONICAL_KEYS`, `#19`).
+- Added `resolve_display_name()` and `resolve_canonical_keys()` at `ed_models` package root and `get_display_name()` / `get_canonical_keys()` on `EliteDomainFacade` (`#19`).
+
+### Changed
+
+- Updated `docs/how-to/compile_models_and_catalogs.md`, `docs/reference/facade_api_reference.md`, `GEMINI.md`, and `.agents/skills/run-models-scripts/SKILL.md` for `localisation` codegen and Pattern B SDD CLIs (`#19`).
+
 ## [0.3.0] - 2027-01-01
 
 ### Added
