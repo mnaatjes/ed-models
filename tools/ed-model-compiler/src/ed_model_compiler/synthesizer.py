@@ -119,6 +119,50 @@ def _render_catalog_module(const_name: str, records: list[dict[str, Any]]) -> st
     return "\n".join(lines)
 
 
+def _render_localisation_module(records: list[dict[str, Any]]) -> str:
+    forward: dict[str, str] = {}
+    reverse_lists: dict[str, list[tuple[int, str]]] = {}
+
+    for rec in records:
+        key = str(rec.get("canonical_key") or rec.get("key") or "")
+        label = str(rec.get("label") or "").strip()
+        freq = int(rec.get("frequency") or 1)
+        if not key or not label:
+            continue
+        forward[key] = label
+        norm = label.casefold()
+        reverse_lists.setdefault(norm, []).append((-freq, key))
+
+    lines = [
+        BANNER,
+        "",
+        "from __future__ import annotations",
+        "",
+        "CANONICAL_KEY_LABELS: dict[str, str] = {",
+    ]
+    for key in sorted(forward):
+        lines.append(f"    {_q(key)}: {_q(forward[key])},")
+    lines.extend(
+        [
+            "}",
+            "",
+            "LABEL_TO_CANONICAL_KEYS: dict[str, tuple[str, ...]] = {",
+        ]
+    )
+    for norm in sorted(reverse_lists):
+        ordered_keys = tuple(k for _, k in sorted(reverse_lists[norm]))
+        lines.append(f"    {_q(norm)}: {_py_literal(ordered_keys)},")
+    lines.extend(
+        [
+            "}",
+            "",
+            '__all__ = ["CANONICAL_KEY_LABELS", "LABEL_TO_CANONICAL_KEYS"]',
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
 def _render_review_doc(inputs: CompiledInputs) -> str:
     lines = [
         "---",
@@ -136,6 +180,7 @@ def _render_review_doc(inputs: CompiledInputs) -> str:
         f"- **Ships:** {len(inputs.catalogs.get('ships', []))}",
         f"- **Commodities:** {len(inputs.catalogs.get('commodities', []))}",
         f"- **Modules:** {len(inputs.catalogs.get('modules', []))}",
+        f"- **Localisation Keys:** {len(inputs.catalogs.get('localisation', []))}",
         f"- **Model Overrides:** {len(inputs.model_overrides)}",
         f"- **Catalog Overrides:** {len(inputs.catalog_overrides)}",
         "",
@@ -155,9 +200,19 @@ def plan_artifacts(inputs: CompiledInputs) -> dict[Path, str]:
         gen_root / "catalogs" / "__init__.py": (
             f"{BANNER}\n\n"
             "from ed_models._generated.catalogs.commodities import COMMODITY_RECORDS\n"
+            "from ed_models._generated.catalogs.localisation import (\n"
+            "    CANONICAL_KEY_LABELS,\n"
+            "    LABEL_TO_CANONICAL_KEYS,\n"
+            ")\n"
             "from ed_models._generated.catalogs.modules import MODULE_RECORDS\n"
             "from ed_models._generated.catalogs.ships import SHIP_HULL_RECORDS\n\n"
-            '__all__ = ["COMMODITY_RECORDS", "MODULE_RECORDS", "SHIP_HULL_RECORDS"]\n'
+            "__all__ = [\n"
+            '    "CANONICAL_KEY_LABELS",\n'
+            '    "COMMODITY_RECORDS",\n'
+            '    "LABEL_TO_CANONICAL_KEYS",\n'
+            '    "MODULE_RECORDS",\n'
+            '    "SHIP_HULL_RECORDS",\n'
+            "]\n"
         ),
         gen_root / "catalogs" / "ships.py": _render_catalog_module(
             "SHIP_HULL_RECORDS", inputs.catalogs.get("ships", [])
@@ -167,6 +222,9 @@ def plan_artifacts(inputs: CompiledInputs) -> dict[Path, str]:
         ),
         gen_root / "catalogs" / "modules.py": _render_catalog_module(
             "MODULE_RECORDS", inputs.catalogs.get("modules", [])
+        ),
+        gen_root / "catalogs" / "localisation.py": _render_localisation_module(
+            inputs.catalogs.get("localisation", [])
         ),
         Path("docs/reference/derived/models_and_catalogs_review.md"): _render_review_doc(inputs),
     }

@@ -116,6 +116,18 @@ def load_and_validate(repo_root: Path) -> CompiledInputs:
         if isinstance(patch, dict):
             merged_catalogs[cat_name][rec_key].update(patch)
 
+    localisation_overrides = overrides_cfg.get("localisation_overrides") or {}
+    loc_bucket = merged_catalogs.setdefault("localisation", {})
+    for key, label in sorted(localisation_overrides.items()):
+        if isinstance(key, str) and isinstance(label, str) and key and label.strip():
+            loc_bucket[key] = {
+                "key": key,
+                "canonical_key": key,
+                "label": label.strip(),
+                "sources": ["rules/overrides.yaml"],
+                "frequency": 1,
+            }
+
     return CompiledInputs(
         enabled_sources=enabled_sources,
         disabled_sources=disabled_sources,

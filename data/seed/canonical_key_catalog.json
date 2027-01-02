@@ -1,0 +1,5869 @@
+{
+  "source": "canonical-key-catalog",
+  "entries": [
+    {
+      "canonical_key": "$MULTIPLAYER_SCENARIO42_TITLE;",
+      "token_kind": "dollar_token",
+      "count": 573,
+      "localised_values": [
+        "Nav Beacon"
+      ]
+    },
+    {
+      "canonical_key": "$ShipName_Police_Independent;",
+      "token_kind": "dollar_token",
+      "count": 249,
+      "localised_values": [
+        "System Authority Vessel"
+      ]
+    },
+    {
+      "canonical_key": "viper",
+      "token_kind": "unwrapped_id",
+      "count": 165,
+      "localised_values": [
+        "Viper Mk III"
+      ]
+    },
+    {
+      "canonical_key": "$Faction_HappinessBand2;",
+      "token_kind": "dollar_token",
+      "count": 118,
+      "localised_values": [
+        "Happy"
+      ]
+    },
+    {
+      "canonical_key": "amm_grenade_shield",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Shield Projector"
+      ]
+    },
+    {
+      "canonical_key": "ballisticsdata",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Ballistics Data"
+      ]
+    },
+    {
+      "canonical_key": "bypass",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "E-Breach"
+      ]
+    },
+    {
+      "canonical_key": "circuitboard",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Circuit Board"
+      ]
+    },
+    {
+      "canonical_key": "circuitswitch",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Circuit Switch"
+      ]
+    },
+    {
+      "canonical_key": "compressionliquefiedgas",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Compression-Liquefied Gas"
+      ]
+    },
+    {
+      "canonical_key": "energycell",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Energy Cell"
+      ]
+    },
+    {
+      "canonical_key": "gmeds",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "G-Meds"
+      ]
+    },
+    {
+      "canonical_key": "healthmonitor",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Health Monitor"
+      ]
+    },
+    {
+      "canonical_key": "healthpack",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Medkit"
+      ]
+    },
+    {
+      "canonical_key": "insightdatabank",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Insight Data Bank"
+      ]
+    },
+    {
+      "canonical_key": "insightentertainmentsuite",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Insight Entertainment Suite"
+      ]
+    },
+    {
+      "canonical_key": "ionisedgas",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Ionised Gas"
+      ]
+    },
+    {
+      "canonical_key": "maintenancelogs",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Maintenance Logs"
+      ]
+    },
+    {
+      "canonical_key": "microsupercapacitor",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Micro Supercapacitor"
+      ]
+    },
+    {
+      "canonical_key": "microtransformer",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Micro Transformer"
+      ]
+    },
+    {
+      "canonical_key": "opticalfibre",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Optical Fibre"
+      ]
+    },
+    {
+      "canonical_key": "personalcomputer",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Personal Computer"
+      ]
+    },
+    {
+      "canonical_key": "productionschedule",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Production Schedule"
+      ]
+    },
+    {
+      "canonical_key": "weaponcomponent",
+      "token_kind": "unwrapped_id",
+      "count": 115,
+      "localised_values": [
+        "Weapon Component"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_salvage;",
+      "token_kind": "dollar_token",
+      "count": 79,
+      "localised_values": [
+        "Salvage"
+      ]
+    },
+    {
+      "canonical_key": "cobramkiii",
+      "token_kind": "unwrapped_id",
+      "count": 74,
+      "localised_values": [
+        "Cobra Mk III"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_foods;",
+      "token_kind": "dollar_token",
+      "count": 50,
+      "localised_values": [
+        "Foods"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Stephen Bell;",
+      "token_kind": "decorated_token",
+      "count": 43,
+      "localised_values": [
+        "Stephen Bell"
+      ]
+    },
+    {
+      "canonical_key": "viper_mkiv",
+      "token_kind": "unwrapped_id",
+      "count": 42,
+      "localised_values": [
+        "Viper Mk IV"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_minerals;",
+      "token_kind": "dollar_token",
+      "count": 39,
+      "localised_values": [
+        "Minerals"
+      ]
+    },
+    {
+      "canonical_key": "asp",
+      "token_kind": "unwrapped_id",
+      "count": 38,
+      "localised_values": [
+        "Asp Explorer"
+      ]
+    },
+    {
+      "canonical_key": "type9",
+      "token_kind": "unwrapped_id",
+      "count": 37,
+      "localised_values": [
+        "Type-9 Heavy"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mischa o'Meanie;",
+      "token_kind": "decorated_token",
+      "count": 34,
+      "localised_values": [
+        "Mischa o'Meanie"
+      ]
+    },
+    {
+      "canonical_key": "cobramkiv",
+      "token_kind": "unwrapped_id",
+      "count": 32,
+      "localised_values": [
+        "Cobra Mk IV"
+      ]
+    },
+    {
+      "canonical_key": "type7",
+      "token_kind": "unwrapped_id",
+      "count": 32,
+      "localised_values": [
+        "Type-7 Transporter"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_consumer_items;",
+      "token_kind": "dollar_token",
+      "count": 31,
+      "localised_values": [
+        "Consumer items"
+      ]
+    },
+    {
+      "canonical_key": "independant_trader",
+      "token_kind": "unwrapped_id",
+      "count": 31,
+      "localised_values": [
+        "Keelback"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_machinery;",
+      "token_kind": "dollar_token",
+      "count": 28,
+      "localised_values": [
+        "Machinery"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_metals;",
+      "token_kind": "dollar_token",
+      "count": 28,
+      "localised_values": [
+        "Metals"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_drugs;",
+      "token_kind": "dollar_token",
+      "count": 27,
+      "localised_values": [
+        "Legal drugs"
+      ]
+    },
+    {
+      "canonical_key": "type6",
+      "token_kind": "unwrapped_id",
+      "count": 26,
+      "localised_values": [
+        "Type-6 Transporter"
+      ]
+    },
+    {
+      "canonical_key": "$economy_Refinery;",
+      "token_kind": "dollar_token",
+      "count": 24,
+      "localised_values": [
+        "Refinery"
+      ]
+    },
+    {
+      "canonical_key": "$economy_Industrial;",
+      "token_kind": "dollar_token",
+      "count": 22,
+      "localised_values": [
+        "Industrial"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_technology;",
+      "token_kind": "dollar_token",
+      "count": 21,
+      "localised_values": [
+        "Technology"
+      ]
+    },
+    {
+      "canonical_key": "diamondbackxl",
+      "token_kind": "unwrapped_id",
+      "count": 20,
+      "localised_values": [
+        "Diamondback Explorer"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_chemicals;",
+      "token_kind": "dollar_token",
+      "count": 19,
+      "localised_values": [
+        "Chemicals"
+      ]
+    },
+    {
+      "canonical_key": "$SYSTEM_SECURITY_high;",
+      "token_kind": "dollar_token",
+      "count": 18,
+      "localised_values": [
+        "High Security"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Patrick Watters;",
+      "token_kind": "decorated_token",
+      "count": 18,
+      "localised_values": [
+        "Patrick Watters"
+      ]
+    },
+    {
+      "canonical_key": "empire_eagle",
+      "token_kind": "unwrapped_id",
+      "count": 18,
+      "localised_values": [
+        "Imperial Eagle"
+      ]
+    },
+    {
+      "canonical_key": "python_nx",
+      "token_kind": "unwrapped_id",
+      "count": 18,
+      "localised_values": [
+        "Python Mk II"
+      ]
+    },
+    {
+      "canonical_key": "$Thermic;",
+      "token_kind": "dollar_token",
+      "count": 16,
+      "localised_values": [
+        "Thermal"
+      ]
+    },
+    {
+      "canonical_key": "$government_Communism;",
+      "token_kind": "dollar_token",
+      "count": 16,
+      "localised_values": [
+        "Communist"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Rejcl;",
+      "token_kind": "decorated_token",
+      "count": 16,
+      "localised_values": [
+        "Rejcl"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Steven Harrison;",
+      "token_kind": "decorated_token",
+      "count": 14,
+      "localised_values": [
+        "Steven Harrison"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Willow Scott;",
+      "token_kind": "decorated_token",
+      "count": 14,
+      "localised_values": [
+        "Willow Scott"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_textiles;",
+      "token_kind": "dollar_token",
+      "count": 13,
+      "localised_values": [
+        "Textiles"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_medicines;",
+      "token_kind": "dollar_token",
+      "count": 12,
+      "localised_values": [
+        "Medicines"
+      ]
+    },
+    {
+      "canonical_key": "$economy_Carrier;",
+      "token_kind": "dollar_token",
+      "count": 12,
+      "localised_values": [
+        "Private Enterprise"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Andrew Brown;",
+      "token_kind": "decorated_token",
+      "count": 12,
+      "localised_values": [
+        "Andrew Brown"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Carl Crozier;",
+      "token_kind": "decorated_token",
+      "count": 12,
+      "localised_values": [
+        "Carl Crozier"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=David J Law;",
+      "token_kind": "decorated_token",
+      "count": 12,
+      "localised_values": [
+        "David J Law"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Simon Robinson;",
+      "token_kind": "decorated_token",
+      "count": 12,
+      "localised_values": [
+        "Simon Robinson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Sophie Rose;",
+      "token_kind": "decorated_token",
+      "count": 12,
+      "localised_values": [
+        "Sophie Rose"
+      ]
+    },
+    {
+      "canonical_key": "$COMMS_entered:#name=Arara;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Entered Channel: Arara"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_industrial_materials;",
+      "token_kind": "dollar_token",
+      "count": 10,
+      "localised_values": [
+        "Industrial materials"
+      ]
+    },
+    {
+      "canonical_key": "$Miner_OnJumpCargoFull01;",
+      "token_kind": "dollar_token",
+      "count": 10,
+      "localised_values": [
+        "Another day, another good haul."
+      ]
+    },
+    {
+      "canonical_key": "$STATION_NoFireZone_entered;",
+      "token_kind": "dollar_token",
+      "count": 10,
+      "localised_values": [
+        "No fire zone entered."
+      ]
+    },
+    {
+      "canonical_key": "$STATION_docking_granted;",
+      "token_kind": "dollar_token",
+      "count": 10,
+      "localised_values": [
+        "Docking request granted."
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Jagger;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Jagger"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Janeway;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Janeway"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Muishout;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Muishout"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Nick Jewell;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Nick Jewell"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Patryn Condor;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Patryn Condor"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Zorbis Thule;",
+      "token_kind": "decorated_token",
+      "count": 10,
+      "localised_values": [
+        "Zorbis Thule"
+      ]
+    },
+    {
+      "canonical_key": "diamondback",
+      "token_kind": "unwrapped_id",
+      "count": 10,
+      "localised_values": [
+        "Diamondback Scout"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_weapons;",
+      "token_kind": "dollar_token",
+      "count": 9,
+      "localised_values": [
+        "Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$COMMS_entered:#name=23 Andromedae;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Entered Channel: 23 Andromedae"
+      ]
+    },
+    {
+      "canonical_key": "$Kinetic;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "Kinetic"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack06;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "Prepare for death, fool!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo03;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "What are you hauling?"
+      ]
+    },
+    {
+      "canonical_key": "$STATION_NoFireZone_exited;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "No fire zone exited."
+      ]
+    },
+    {
+      "canonical_key": "$USS_Type_MissionTarget;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "Target"
+      ]
+    },
+    {
+      "canonical_key": "$economy_Agri;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "Agriculture"
+      ]
+    },
+    {
+      "canonical_key": "$government_Theocracy;",
+      "token_kind": "dollar_token",
+      "count": 8,
+      "localised_values": [
+        "Theocracy"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Grant Standfast;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Grant Standfast"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Griblet;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Griblet"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=H;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "H"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=LeVar;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "LeVar"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Matthew Nell;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Matthew Nell"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mordecai;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Mordecai"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Niklas Richardson;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Niklas Richardson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Rory Trachtatis;",
+      "token_kind": "decorated_token",
+      "count": 8,
+      "localised_values": [
+        "Rory Trachtatis"
+      ]
+    },
+    {
+      "canonical_key": "emissiondata",
+      "token_kind": "unwrapped_id",
+      "count": 8,
+      "localised_values": [
+        "Unexpected Emission Data"
+      ]
+    },
+    {
+      "canonical_key": "krait_light",
+      "token_kind": "unwrapped_id",
+      "count": 8,
+      "localised_values": [
+        "Krait Phantom"
+      ]
+    },
+    {
+      "canonical_key": "shieldcyclerecordings",
+      "token_kind": "unwrapped_id",
+      "count": 8,
+      "localised_values": [
+        "Distorted Shield Cycle Recordings"
+      ]
+    },
+    {
+      "canonical_key": "special_incendiary_rounds",
+      "token_kind": "unwrapped_id",
+      "count": 8,
+      "localised_values": [
+        "Incendiary Rounds"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage02;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Impossible!"
+      ]
+    },
+    {
+      "canonical_key": "$DockingChatter_Neutral;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Ensure to observe starport protocol during your visit, pilot."
+      ]
+    },
+    {
+      "canonical_key": "$Miner_OnJumpCargoFull04;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Cracked and stacked, I'm full to burst. Heading back."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack11;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "You've made your last jump, space dust."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo06;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Let's see what you are carrying."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo08;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "What do you have in your cargo hold?"
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArriveInvestigate01;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Investigating reports of crime."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArriveInvestigate04;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Emergency response squad in position."
+      ]
+    },
+    {
+      "canonical_key": "$government_Carrier;",
+      "token_kind": "dollar_token",
+      "count": 6,
+      "localised_values": [
+        "Private Ownership"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Anselm haut Rodric;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Anselm haut Rodric"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Carolino Magnus;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Carolino Magnus"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Dean Davies;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Dean Davies"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Desert Orchid;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Desert Orchid"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Dr Emery;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Dr Emery"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Edwin Rosling;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Edwin Rosling"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Emily Dawson;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Emily Dawson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Fat Fez;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Fat Fez"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Inge-Mo;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Inge-Mo"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Jettero;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Jettero"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Ken Varely;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Ken Varely"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Killian Morvik;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Killian Morvik"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Millis;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Millis"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Retrocosm;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Retrocosm"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=SimonE;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "SimonE"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Solphist Solipism;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Solphist Solipism"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Squibbo;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Squibbo"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Tiloc;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Tiloc"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Vakar;",
+      "token_kind": "decorated_token",
+      "count": 6,
+      "localised_values": [
+        "Vakar"
+      ]
+    },
+    {
+      "canonical_key": "Empire_Courier",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Imperial Courier"
+      ]
+    },
+    {
+      "canonical_key": "asp_scout",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Asp Scout"
+      ]
+    },
+    {
+      "canonical_key": "cobramkv",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Cobra Mk V"
+      ]
+    },
+    {
+      "canonical_key": "empire_courier",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Imperial Courier"
+      ]
+    },
+    {
+      "canonical_key": "empire_trader",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Imperial Clipper"
+      ]
+    },
+    {
+      "canonical_key": "explorer_nx",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Caspian Explorer"
+      ]
+    },
+    {
+      "canonical_key": "lakonminer",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Type-11 Prospector"
+      ]
+    },
+    {
+      "canonical_key": "mediumtransport01",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Lynx Highliner"
+      ]
+    },
+    {
+      "canonical_key": "panthermkii",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Panther Clipper Mk II"
+      ]
+    },
+    {
+      "canonical_key": "smallcombat01_nx",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Kestrel Mk II"
+      ]
+    },
+    {
+      "canonical_key": "special_engine_cooled",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Thermal Spread"
+      ]
+    },
+    {
+      "canonical_key": "special_powerdistributor_efficient",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Flow Control"
+      ]
+    },
+    {
+      "canonical_key": "special_powerplant_cooled",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Thermal Spread"
+      ]
+    },
+    {
+      "canonical_key": "typex",
+      "token_kind": "unwrapped_id",
+      "count": 6,
+      "localised_values": [
+        "Alliance Chieftain"
+      ]
+    },
+    {
+      "canonical_key": "compactemissionsdata",
+      "token_kind": "unwrapped_id",
+      "count": 5,
+      "localised_values": [
+        "Abnormal Compact Emissions Data"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage01;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "How is this happening?!"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage03;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "You fight a good fight!"
+      ]
+    },
+    {
+      "canonical_key": "$Commuter_AuthorityScan05;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "On what grounds are you scanning this vessel, officer?"
+      ]
+    },
+    {
+      "canonical_key": "$DockingChatter_Cordial;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Welcome back, Commander."
+      ]
+    },
+    {
+      "canonical_key": "$Escort_AttackRun08;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "I want to reach out and touch someone."
+      ]
+    },
+    {
+      "canonical_key": "$Miner_OnJumpCargoFull02;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Reporting in. Cargo full, returning to base."
+      ]
+    },
+    {
+      "canonical_key": "$Miner_OnJumpCargoFull03;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Maxed out and good to go, heading home."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_Arrival06;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Hahahahaha!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack02;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "You choose death then. Very well."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack10;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Die now, wretch!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack14;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Your doom approaches."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack15;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "There will be no escape for you."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack16;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "I have you in my sights."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnEnemyShipDetection07;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Hostile ships on the scanner."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnEnemyShipDetection08;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Things just got a bit more complicated."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnEnemyShipDetection09;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Hostile targets in range."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo01;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "I see all!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo04;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "What do you carry, I wonder?"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo07;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Do you have anything of value?"
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArriveInvestigate03;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Crime response flight deployed."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArriveInvestigate05;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "Police response unit in position."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch04;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "No crimes detected. You're free to go, Commander."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch08;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "All done and you're clear to proceed, Commander."
+      ]
+    },
+    {
+      "canonical_key": "$Smuggler_NearDeath02;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "I won't let it end like this!"
+      ]
+    },
+    {
+      "canonical_key": "$Smuggler_NearDeath05;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "The boss isn't going to like this."
+      ]
+    },
+    {
+      "canonical_key": "$Trader_OnEnemyShipDetection02;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "I strongly advise you against this."
+      ]
+    },
+    {
+      "canonical_key": "$Trader_OnEnemyShipDetection05;",
+      "token_kind": "dollar_token",
+      "count": 4,
+      "localised_values": [
+        "We don't have to do this!"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Alex Dove;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Alex Dove"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Case Turner;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Case Turner"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Charles Skuhersky;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Charles Skuhersky"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Chris Downs;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Chris Downs"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=D Raznin aka The Russian;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "D Raznin aka The Russian"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Decado;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Decado"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Degalian;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Degalian"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Dexter Forest;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Dexter Forest"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=HobNail;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "HobNail"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Ingwe;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Ingwe"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Irfidel;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Irfidel"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Jeremy Curtis;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Jeremy Curtis"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Lawrence Yuki;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Lawrence Yuki"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mas Vuldhelar;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Mas Vuldhelar"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mathew Jays;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Mathew Jays"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mattias MJ;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Mattias MJ"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Olaf Lukvart;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Olaf Lukvart"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Rob Sharp;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Rob Sharp"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Ronin;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Ronin"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Sarah Mundell;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Sarah Mundell"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Vrell;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Vrell"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Wayne Jalleh;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Wayne Jalleh"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Wytze Keuning;",
+      "token_kind": "decorated_token",
+      "count": 4,
+      "localised_values": [
+        "Wytze Keuning"
+      ]
+    },
+    {
+      "canonical_key": "Krait_MkII",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Krait Mk II"
+      ]
+    },
+    {
+      "canonical_key": "scanarchives",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Unidentified Scan Archives"
+      ]
+    },
+    {
+      "canonical_key": "shielddensityreports",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Untypical Shield Scans"
+      ]
+    },
+    {
+      "canonical_key": "shieldfrequencydata",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Peculiar Shield Frequency Data"
+      ]
+    },
+    {
+      "canonical_key": "shieldpatternanalysis",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Aberrant Shield Pattern Analysis"
+      ]
+    },
+    {
+      "canonical_key": "special_armour_kinetic",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Angled Plating"
+      ]
+    },
+    {
+      "canonical_key": "special_fsd_lightweight",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Stripped Down"
+      ]
+    },
+    {
+      "canonical_key": "special_shield_lightweight",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Stripped Down"
+      ]
+    },
+    {
+      "canonical_key": "special_weapon_efficient",
+      "token_kind": "unwrapped_id",
+      "count": 4,
+      "localised_values": [
+        "Flow Control"
+      ]
+    },
+    {
+      "canonical_key": "$MARKET_category_waste;",
+      "token_kind": "dollar_token",
+      "count": 3,
+      "localised_values": [
+        "Waste"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage04;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "I don't believe it!"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage05;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "No, no!"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage07;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Too much damage!"
+      ]
+    },
+    {
+      "canonical_key": "$BadKarmaCriticalDamage09;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "I can see when I'm outmatched."
+      ]
+    },
+    {
+      "canonical_key": "$BountyHunter_ThankYouPassedStopAndSearch01;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "That's a shame. I felt sure you had a bounty on you."
+      ]
+    },
+    {
+      "canonical_key": "$BountyHunter_ThankYouPassedStopAndSearch03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "I'll be watching you."
+      ]
+    },
+    {
+      "canonical_key": "$Commuter_AuthorityScan06;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "What's going on here, officer?"
+      ]
+    },
+    {
+      "canonical_key": "$Escort_AttackRun02;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Engaging target."
+      ]
+    },
+    {
+      "canonical_key": "$Escort_NearDeath03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "I've got a problem here... requesting assistance."
+      ]
+    },
+    {
+      "canonical_key": "$Escort_NearDeath09;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Where's my support?"
+      ]
+    },
+    {
+      "canonical_key": "$Military_Passthrough03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Holding the line..."
+      ]
+    },
+    {
+      "canonical_key": "$Military_Passthrough05;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "ADCS ready. No hostiles sighted. All hands on standby."
+      ]
+    },
+    {
+      "canonical_key": "$Military_Passthrough06;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "On patrol. Scanning for hostiles."
+      ]
+    },
+    {
+      "canonical_key": "$MissionUtil_FactionTag_Pirate;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Pirates"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_Arrival08;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Prepare to hand over your cargo."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_Arrival14;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Everybody keep cool - this will end well for us."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Now you die, victim."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack05;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "You have no chance now."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack08;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Die!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack12;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "I'm coming for you!"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnDeclarePiracyAttack13;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Your end is nigh."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnEnemyShipDetection04;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Hostiles? The hits just keep on coming."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnNoCargoFound08;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "A wasted effort. There's no cargo here."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo05;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "What treats do you carry?"
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo09;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "The scan will soon be over."
+      ]
+    },
+    {
+      "canonical_key": "$Pirate_OnStartScanCargo10;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Let me see what you have."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArrivedAtInvestigationLocation01;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "All citizens must submit to authority scans. Do not attempt to flee!"
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArrivedAtInvestigationLocation02;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Cease and desist! Submit to authority scans immediately!"
+      ]
+    },
+    {
+      "canonical_key": "$Police_ArrivedAtInvestigationLocation04;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Rapid deployment unit deployed. Initiating scans of all ships in the area."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch01;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Thank you for your cooperation, Commander."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "All clear. Carry on, pilot."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch09;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Move along, Commander, we're done here."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch10;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Everything looks fine, Commander. Have a good day."
+      ]
+    },
+    {
+      "canonical_key": "$Police_ThankYouPassedStopAndSearch11;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "We didn't find anything on you this time."
+      ]
+    },
+    {
+      "canonical_key": "$Smuggler_NearDeath03;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "You almost had me there!"
+      ]
+    },
+    {
+      "canonical_key": "$Smuggler_NearDeath04;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "You're making a big mistake!"
+      ]
+    },
+    {
+      "canonical_key": "$Smuggler_OnAuthorityDetection04;",
+      "token_kind": "dollar_token",
+      "count": 2,
+      "localised_values": [
+        "Great... more trouble."
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Adam McDonagh;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Adam McDonagh"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Ant;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Ant"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Booker;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Booker"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Bruder Gottfried;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Bruder Gottfried"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Carlo Rocco;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Carlo Rocco"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Dan;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Dan"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=David Dunhill;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "David Dunhill"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Dmitry Fedotov;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Dmitry Fedotov"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Domino Espa;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Domino Espa"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Duke Kordus;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Duke Kordus"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Emanuel Garber;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Emanuel Garber"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Felix Fuellgraf;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Felix Fuellgraf"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Gaz Lizard;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Gaz Lizard"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Jacobus Johannes;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Jacobus Johannes"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=James Sargent;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "James Sargent"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Janne Nisula;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Janne Nisula"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=John Tennyson;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "John Tennyson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=JonnyDK;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "JonnyDK"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Jun Seba;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Jun Seba"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Kenneth Wiant;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Kenneth Wiant"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Larrs Jansen;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Larrs Jansen"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Lupus;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Lupus"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Magnusson;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Magnusson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Michael Hob;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Michael Hob"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mickael Houet;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Mickael Houet"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Mike Garrett;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Mike Garrett"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Nikita Bailey;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Nikita Bailey"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Oliver McDonald;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Oliver McDonald"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Platon Oberon;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Platon Oberon"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Rey;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Rey"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Ricardo Haynes;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Ricardo Haynes"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Richard Lundgren;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Richard Lundgren"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Robert Toldo;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Robert Toldo"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Shaun Robertson;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Shaun Robertson"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Si Bri;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Si Bri"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Simon Nixon;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Simon Nixon"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Simone Pfau;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Simone Pfau"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Soakerl;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Soakerl"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Tresik;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Tresik"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Twilight;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Twilight"
+      ]
+    },
+    {
+      "canonical_key": "$npc_name_decorate:#name=Wendy McColm;",
+      "token_kind": "decorated_token",
+      "count": 2,
+      "localised_values": [
+        "Wendy McColm"
+      ]
+    },
+    {
+      "canonical_key": "adaptiveencryptors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Adaptive Encryptors Capture"
+      ]
+    },
+    {
+      "canonical_key": "ancientbiologicaldata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pattern Alpha Obelisk Data"
+      ]
+    },
+    {
+      "canonical_key": "ancientculturaldata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pattern Beta Obelisk Data"
+      ]
+    },
+    {
+      "canonical_key": "ancienthistoricaldata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pattern Gamma Obelisk Data"
+      ]
+    },
+    {
+      "canonical_key": "ancientlanguagedata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pattern Delta Obelisk Data"
+      ]
+    },
+    {
+      "canonical_key": "ancienttechnologicaldata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pattern Epsilon Obelisk Data"
+      ]
+    },
+    {
+      "canonical_key": "archivedemissiondata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Irregular Emission Data"
+      ]
+    },
+    {
+      "canonical_key": "basicconductors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Basic Conductors"
+      ]
+    },
+    {
+      "canonical_key": "bulkscandata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Anomalous Bulk Scan Data"
+      ]
+    },
+    {
+      "canonical_key": "chemicaldistillery",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Chemical Distillery"
+      ]
+    },
+    {
+      "canonical_key": "chemicalmanipulators",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Chemical Manipulators"
+      ]
+    },
+    {
+      "canonical_key": "chemicalprocessors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Chemical Processors"
+      ]
+    },
+    {
+      "canonical_key": "chemicalstorageunits",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Chemical Storage Units"
+      ]
+    },
+    {
+      "canonical_key": "classifiedscandata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Classified Scan Fragment"
+      ]
+    },
+    {
+      "canonical_key": "compactcomposites",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Compact Composites"
+      ]
+    },
+    {
+      "canonical_key": "compoundshielding",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Compound Shielding"
+      ]
+    },
+    {
+      "canonical_key": "conductiveceramics",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Conductive Ceramics"
+      ]
+    },
+    {
+      "canonical_key": "conductivecomponents",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Conductive Components"
+      ]
+    },
+    {
+      "canonical_key": "configurablecomponents",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Configurable Components"
+      ]
+    },
+    {
+      "canonical_key": "consumerfirmware",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Modified Consumer Firmware"
+      ]
+    },
+    {
+      "canonical_key": "crystalshards",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Crystal Shards"
+      ]
+    },
+    {
+      "canonical_key": "dataminedwake",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Datamined Wake Exceptions"
+      ]
+    },
+    {
+      "canonical_key": "decodedemissiondata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Decoded Emission Data"
+      ]
+    },
+    {
+      "canonical_key": "disruptedwakeechoes",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Atypical Disrupted Wake Echoes"
+      ]
+    },
+    {
+      "canonical_key": "electrochemicalarrays",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Electrochemical Arrays"
+      ]
+    },
+    {
+      "canonical_key": "embeddedfirmware",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Modified Embedded Firmware"
+      ]
+    },
+    {
+      "canonical_key": "encodedscandata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Divergent Scan Data"
+      ]
+    },
+    {
+      "canonical_key": "encryptedfiles",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Unusual Encrypted Files"
+      ]
+    },
+    {
+      "canonical_key": "encryptionarchives",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Atypical Encryption Archives"
+      ]
+    },
+    {
+      "canonical_key": "encryptioncodes",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Tagged Encryption Codes"
+      ]
+    },
+    {
+      "canonical_key": "fedcorecomposites",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Core Dynamics Composites"
+      ]
+    },
+    {
+      "canonical_key": "fedproprietarycomposites",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Proprietary Composites"
+      ]
+    },
+    {
+      "canonical_key": "filamentcomposites",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Filament Composites"
+      ]
+    },
+    {
+      "canonical_key": "focuscrystals",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Focus Crystals"
+      ]
+    },
+    {
+      "canonical_key": "fsdtelemetry",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Anomalous FSD Telemetry"
+      ]
+    },
+    {
+      "canonical_key": "galvanisingalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Galvanising Alloys"
+      ]
+    },
+    {
+      "canonical_key": "gridresistors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Grid Resistors"
+      ]
+    },
+    {
+      "canonical_key": "guardian_powercell",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Guardian Power Cell"
+      ]
+    },
+    {
+      "canonical_key": "guardian_powerconduit",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Guardian Power Conduit"
+      ]
+    },
+    {
+      "canonical_key": "guardian_sentinel_weaponparts",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Guardian Sentinel Weapon Parts"
+      ]
+    },
+    {
+      "canonical_key": "guardian_sentinel_wreckagecomponents",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Guardian Wreckage Components"
+      ]
+    },
+    {
+      "canonical_key": "guardian_techcomponent",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Guardian Technology Component"
+      ]
+    },
+    {
+      "canonical_key": "heatconductionwiring",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Heat Conduction Wiring"
+      ]
+    },
+    {
+      "canonical_key": "heatdispersionplate",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Heat Dispersion Plate"
+      ]
+    },
+    {
+      "canonical_key": "heatexchangers",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Heat Exchangers"
+      ]
+    },
+    {
+      "canonical_key": "heatresistantceramics",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Heat Resistant Ceramics"
+      ]
+    },
+    {
+      "canonical_key": "heatvanes",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Heat Vanes"
+      ]
+    },
+    {
+      "canonical_key": "highdensitycomposites",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "High Density Composites"
+      ]
+    },
+    {
+      "canonical_key": "hybridcapacitors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Hybrid Capacitors"
+      ]
+    },
+    {
+      "canonical_key": "hyperspacetrajectories",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Eccentric Hyperspace Trajectories"
+      ]
+    },
+    {
+      "canonical_key": "imperialshielding",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Imperial Shielding"
+      ]
+    },
+    {
+      "canonical_key": "industrialfirmware",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Cracked Industrial Firmware"
+      ]
+    },
+    {
+      "canonical_key": "legacyfirmware",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Specialised Legacy Firmware"
+      ]
+    },
+    {
+      "canonical_key": "mechanicalcomponents",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Mechanical Components"
+      ]
+    },
+    {
+      "canonical_key": "mechanicalequipment",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Mechanical Equipment"
+      ]
+    },
+    {
+      "canonical_key": "mechanicalscrap",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Mechanical Scrap"
+      ]
+    },
+    {
+      "canonical_key": "militarygradealloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Military Grade Alloys"
+      ]
+    },
+    {
+      "canonical_key": "militarysupercapacitors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Military Supercapacitors"
+      ]
+    },
+    {
+      "canonical_key": "pharmaceuticalisolators",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Pharmaceutical Isolators"
+      ]
+    },
+    {
+      "canonical_key": "phasealloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Phase Alloys"
+      ]
+    },
+    {
+      "canonical_key": "polymercapacitors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Polymer Capacitors"
+      ]
+    },
+    {
+      "canonical_key": "precipitatedalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Precipitated Alloys"
+      ]
+    },
+    {
+      "canonical_key": "protoheatradiators",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Proto Heat Radiators"
+      ]
+    },
+    {
+      "canonical_key": "protolightalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Proto Light Alloys"
+      ]
+    },
+    {
+      "canonical_key": "protoradiolicalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Proto Radiolic Alloys"
+      ]
+    },
+    {
+      "canonical_key": "refinedfocuscrystals",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Refined Focus Crystals"
+      ]
+    },
+    {
+      "canonical_key": "salvagedalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Salvaged Alloys"
+      ]
+    },
+    {
+      "canonical_key": "scandatabanks",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Classified Scan Databanks"
+      ]
+    },
+    {
+      "canonical_key": "scrambledemissiondata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Exceptional Scrambled Emission Data"
+      ]
+    },
+    {
+      "canonical_key": "securityfirmware",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Security Firmware Patch"
+      ]
+    },
+    {
+      "canonical_key": "shieldemitters",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Shield Emitters"
+      ]
+    },
+    {
+      "canonical_key": "shieldingsensors",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Shielding Sensors"
+      ]
+    },
+    {
+      "canonical_key": "shieldsoakanalysis",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Inconsistent Shield Soak Analysis"
+      ]
+    },
+    {
+      "canonical_key": "special_armour_explosive",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Layered Plating"
+      ]
+    },
+    {
+      "canonical_key": "special_fsd_cooled",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Thermal Spread"
+      ]
+    },
+    {
+      "canonical_key": "special_shield_regenerative",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Fast Charge"
+      ]
+    },
+    {
+      "canonical_key": "symmetrickeys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Open Symmetric Keys"
+      ]
+    },
+    {
+      "canonical_key": "temperedalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Tempered Alloys"
+      ]
+    },
+    {
+      "canonical_key": "tg_causticcrystal",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Caustic Crystal"
+      ]
+    },
+    {
+      "canonical_key": "tg_interdictiondata",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Thargoid Interdiction Telemetry"
+      ]
+    },
+    {
+      "canonical_key": "tg_propulsionelement",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Propulsion Elements"
+      ]
+    },
+    {
+      "canonical_key": "thermicalloys",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Thermic Alloys"
+      ]
+    },
+    {
+      "canonical_key": "typex_2",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Alliance Crusader"
+      ]
+    },
+    {
+      "canonical_key": "uncutfocuscrystals",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Flawed Focus Crystals"
+      ]
+    },
+    {
+      "canonical_key": "unknownenergysource",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Sensor Fragment"
+      ]
+    },
+    {
+      "canonical_key": "wakesolutions",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Strange Wake Solutions"
+      ]
+    },
+    {
+      "canonical_key": "wornshieldemitters",
+      "token_kind": "unwrapped_id",
+      "count": 2,
+      "localised_values": [
+        "Worn Shield Emitters"
+      ]
+    },
+    {
+      "canonical_key": "$advancedcatalysers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Advanced Catalysers"
+      ]
+    },
+    {
+      "canonical_key": "$advancedmedicines_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Advanced Medicines"
+      ]
+    },
+    {
+      "canonical_key": "$advert1_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ultra-Compact Processor Prototypes"
+      ]
+    },
+    {
+      "canonical_key": "$aerialedenapple_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Eden Apples Of Aerial"
+      ]
+    },
+    {
+      "canonical_key": "$agriculturalmedicines_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Agri-Medicines"
+      ]
+    },
+    {
+      "canonical_key": "$agronomictreatment_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Agronomic Treatment"
+      ]
+    },
+    {
+      "canonical_key": "$alacarakmoskinart_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Alacarakmo Skin Art"
+      ]
+    },
+    {
+      "canonical_key": "$albinoquechuamammoth_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Albino Quechua Mammoth Meat"
+      ]
+    },
+    {
+      "canonical_key": "$alexandrite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Alexandrite"
+      ]
+    },
+    {
+      "canonical_key": "$algae_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Algae"
+      ]
+    },
+    {
+      "canonical_key": "$alieneggs_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Leathery Eggs"
+      ]
+    },
+    {
+      "canonical_key": "$altairianskin_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Altairian Skin"
+      ]
+    },
+    {
+      "canonical_key": "$aluminium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Aluminium"
+      ]
+    },
+    {
+      "canonical_key": "$alyabodilysoap_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Alya Body Soap"
+      ]
+    },
+    {
+      "canonical_key": "$ancientcasket_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Casket"
+      ]
+    },
+    {
+      "canonical_key": "$ancientkey_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ancient Key"
+      ]
+    },
+    {
+      "canonical_key": "$ancientorb_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Orb"
+      ]
+    },
+    {
+      "canonical_key": "$ancientrelic_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Relic"
+      ]
+    },
+    {
+      "canonical_key": "$ancientrelictg_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Unclassified Relic"
+      ]
+    },
+    {
+      "canonical_key": "$ancienttablet_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Tablet"
+      ]
+    },
+    {
+      "canonical_key": "$ancienttotem_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Totem"
+      ]
+    },
+    {
+      "canonical_key": "$ancienturn_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Guardian Urn"
+      ]
+    },
+    {
+      "canonical_key": "$anduligafireworks_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Anduliga Fire Works"
+      ]
+    },
+    {
+      "canonical_key": "$animalmeat_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Animal Meat"
+      ]
+    },
+    {
+      "canonical_key": "$animalmonitors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Animal Monitors"
+      ]
+    },
+    {
+      "canonical_key": "$antiquejewellery_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Antique Jewellery"
+      ]
+    },
+    {
+      "canonical_key": "$anynacoffee_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Any Na Coffee"
+      ]
+    },
+    {
+      "canonical_key": "$apavietii_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Apa Vietii"
+      ]
+    },
+    {
+      "canonical_key": "$aquaponicsystems_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Aquaponic Systems"
+      ]
+    },
+    {
+      "canonical_key": "$aroucaconventualsweets_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Arouca Conventual Sweets"
+      ]
+    },
+    {
+      "canonical_key": "$articulationmotors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Articulation Motors"
+      ]
+    },
+    {
+      "canonical_key": "$assaultplans_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Assault Plans"
+      ]
+    },
+    {
+      "canonical_key": "$atmosphericextractors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Atmospheric Processors"
+      ]
+    },
+    {
+      "canonical_key": "$autofabricators_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Auto-Fabricators"
+      ]
+    },
+    {
+      "canonical_key": "$azcancriformula42_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "AZ Cancri Formula 42"
+      ]
+    },
+    {
+      "canonical_key": "$bakedgreebles_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Baked Greebles"
+      ]
+    },
+    {
+      "canonical_key": "$baltahsinevacuumkrill_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Baltah'sine Vacuum Krill"
+      ]
+    },
+    {
+      "canonical_key": "$bankiamphibiousleather_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Banki Amphibious Leather"
+      ]
+    },
+    {
+      "canonical_key": "$basicmedicines_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Basic Medicines"
+      ]
+    },
+    {
+      "canonical_key": "$bastnasite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bastnasite"
+      ]
+    },
+    {
+      "canonical_key": "$bastsnakegin_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bast Snake Gin"
+      ]
+    },
+    {
+      "canonical_key": "$battleweapons_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Battle Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$bauxite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bauxite"
+      ]
+    },
+    {
+      "canonical_key": "$beer_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Beer"
+      ]
+    },
+    {
+      "canonical_key": "$belalansrayleather_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Belalans Ray Leather"
+      ]
+    },
+    {
+      "canonical_key": "$benitoite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Benitoite"
+      ]
+    },
+    {
+      "canonical_key": "$bertrandite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bertrandite"
+      ]
+    },
+    {
+      "canonical_key": "$beryllium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Beryllium"
+      ]
+    },
+    {
+      "canonical_key": "$bioreducinglichen_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bioreducing Lichen"
+      ]
+    },
+    {
+      "canonical_key": "$biowaste_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Biowaste"
+      ]
+    },
+    {
+      "canonical_key": "$bismuth_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bismuth"
+      ]
+    },
+    {
+      "canonical_key": "$bluemilk_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Azure Milk"
+      ]
+    },
+    {
+      "canonical_key": "$bootlegliquor_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bootleg Liquor"
+      ]
+    },
+    {
+      "canonical_key": "$borasetanipathogenetics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Borasetani Pathogenetics"
+      ]
+    },
+    {
+      "canonical_key": "$bromellite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bromellite"
+      ]
+    },
+    {
+      "canonical_key": "$buckyballbeermats_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Buckyball Beer Mats"
+      ]
+    },
+    {
+      "canonical_key": "$buildingfabricators_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Building Fabricators"
+      ]
+    },
+    {
+      "canonical_key": "$burnhambiledistillate_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Burnham Bile Distillate"
+      ]
+    },
+    {
+      "canonical_key": "$cd75catcoffee_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "CD-75 Kitten Brand Coffee"
+      ]
+    },
+    {
+      "canonical_key": "$centaurimegagin_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Centauri Mega Gin"
+      ]
+    },
+    {
+      "canonical_key": "$ceramiccomposites_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ceramic Composites"
+      ]
+    },
+    {
+      "canonical_key": "$ceremonialheiketea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ceremonial Heike Tea"
+      ]
+    },
+    {
+      "canonical_key": "$cetiaepyornisegg_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Aepyornis Egg"
+      ]
+    },
+    {
+      "canonical_key": "$cetirabbits_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ceti Rabbits"
+      ]
+    },
+    {
+      "canonical_key": "$chameleoncloth_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Chameleon Cloth"
+      ]
+    },
+    {
+      "canonical_key": "$chateaudeaegaeon_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Chateau De Aegaeon"
+      ]
+    },
+    {
+      "canonical_key": "$chemicalwaste_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Chemical Waste"
+      ]
+    },
+    {
+      "canonical_key": "$cherbonesbloodcrystals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Cherbones Blood Crystals"
+      ]
+    },
+    {
+      "canonical_key": "$chieridanimarinepaste_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Chi Eridani Marine Paste"
+      ]
+    },
+    {
+      "canonical_key": "$classifiedexperimentalequipment_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Classified Experimental Equipment"
+      ]
+    },
+    {
+      "canonical_key": "$clothing_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Clothing"
+      ]
+    },
+    {
+      "canonical_key": "$cmmcomposite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "CMM Composite"
+      ]
+    },
+    {
+      "canonical_key": "$cobalt_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Cobalt"
+      ]
+    },
+    {
+      "canonical_key": "$coffee_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Coffee"
+      ]
+    },
+    {
+      "canonical_key": "$coltan_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Coltan"
+      ]
+    },
+    {
+      "canonical_key": "$comercialsamples_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Commercial Samples"
+      ]
+    },
+    {
+      "canonical_key": "$computercomponents_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Computer Components"
+      ]
+    },
+    {
+      "canonical_key": "$conductivefabrics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Conductive Fabrics"
+      ]
+    },
+    {
+      "canonical_key": "$consumertechnology_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Consumer Technology"
+      ]
+    },
+    {
+      "canonical_key": "$coolinghoses_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Micro-weave Cooling Hoses"
+      ]
+    },
+    {
+      "canonical_key": "$copper_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Copper"
+      ]
+    },
+    {
+      "canonical_key": "$coquimspongiformvictuals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Coquim Spongiform Victuals"
+      ]
+    },
+    {
+      "canonical_key": "$coralsap_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Coral Sap"
+      ]
+    },
+    {
+      "canonical_key": "$cropharvesters_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Crop Harvesters"
+      ]
+    },
+    {
+      "canonical_key": "$cryolite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Cryolite"
+      ]
+    },
+    {
+      "canonical_key": "$crystallinespheres_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Crystalline Spheres"
+      ]
+    },
+    {
+      "canonical_key": "$curatedcommodity_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Curated Commodity Package"
+      ]
+    },
+    {
+      "canonical_key": "$damnacarapaces_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Damna Carapaces"
+      ]
+    },
+    {
+      "canonical_key": "$datacore_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Data Core"
+      ]
+    },
+    {
+      "canonical_key": "$deltaphoenicispalms_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Delta Phoenicis Palms"
+      ]
+    },
+    {
+      "canonical_key": "$deuringastruffles_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Deuringas Truffles"
+      ]
+    },
+    {
+      "canonical_key": "$deuterium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Deuterium"
+      ]
+    },
+    {
+      "canonical_key": "$diagnosticsensor_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Hardware Diagnostic Sensor"
+      ]
+    },
+    {
+      "canonical_key": "$diamond_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Diamond"
+      ]
+    },
+    {
+      "canonical_key": "$diplomaticbag_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Diplomatic Bag"
+      ]
+    },
+    {
+      "canonical_key": "$disomacorn_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Diso Ma Corn"
+      ]
+    },
+    {
+      "canonical_key": "$domesticappliances_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Domestic Appliances"
+      ]
+    },
+    {
+      "canonical_key": "$duradrives_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Duradrives"
+      ]
+    },
+    {
+      "canonical_key": "$earthrelics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Earth Relics"
+      ]
+    },
+    {
+      "canonical_key": "$eleuthermals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Eleu Thermals"
+      ]
+    },
+    {
+      "canonical_key": "$emergencypowercells_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Emergency Power Cells"
+      ]
+    },
+    {
+      "canonical_key": "$encripteddatastorage_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Encrypted Data Storage"
+      ]
+    },
+    {
+      "canonical_key": "$encryptedcorrespondence_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Encrypted Correspondence"
+      ]
+    },
+    {
+      "canonical_key": "$eraninpearlwhisky_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Eranin Pearl Whisky"
+      ]
+    },
+    {
+      "canonical_key": "$eshuumbrellas_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Eshu Umbrellas"
+      ]
+    },
+    {
+      "canonical_key": "$ethgrezeteabuds_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ethgreze Tea Buds"
+      ]
+    },
+    {
+      "canonical_key": "$evacuationshelter_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Evacuation Shelter"
+      ]
+    },
+    {
+      "canonical_key": "$exhaustmanifold_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Exhaust Manifold"
+      ]
+    },
+    {
+      "canonical_key": "$explosives_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Explosives"
+      ]
+    },
+    {
+      "canonical_key": "$fish_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Fish"
+      ]
+    },
+    {
+      "canonical_key": "$foodcartridges_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Food Cartridges"
+      ]
+    },
+    {
+      "canonical_key": "$fossilremnants_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Fossil Remnants"
+      ]
+    },
+    {
+      "canonical_key": "$fruitandvegetables_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Fruit and Vegetables"
+      ]
+    },
+    {
+      "canonical_key": "$fujintea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Fujin Tea"
+      ]
+    },
+    {
+      "canonical_key": "$galactictravelguide_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Galactic Travel Guide"
+      ]
+    },
+    {
+      "canonical_key": "$gallite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gallite"
+      ]
+    },
+    {
+      "canonical_key": "$gallium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gallium"
+      ]
+    },
+    {
+      "canonical_key": "$geawendancedust_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Geawen Dance Dust"
+      ]
+    },
+    {
+      "canonical_key": "$genebank_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gene Bank"
+      ]
+    },
+    {
+      "canonical_key": "$geologicalequipment_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Geological Equipment"
+      ]
+    },
+    {
+      "canonical_key": "$geologicalsamples_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Geological Samples"
+      ]
+    },
+    {
+      "canonical_key": "$gerasiangueuzebeer_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gerasian Gueuze Beer"
+      ]
+    },
+    {
+      "canonical_key": "$giantirukamasnails_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Giant Irukama Snails"
+      ]
+    },
+    {
+      "canonical_key": "$giantverrix_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Giant Verrix"
+      ]
+    },
+    {
+      "canonical_key": "$gilyasignatureweapons_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gilya Signature Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$gold_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Gold"
+      ]
+    },
+    {
+      "canonical_key": "$gomanyauponcoffee_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Goman Yaupon Coffee"
+      ]
+    },
+    {
+      "canonical_key": "$goslarite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Goslarite"
+      ]
+    },
+    {
+      "canonical_key": "$grain_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Grain"
+      ]
+    },
+    {
+      "canonical_key": "$grandidierite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Grandidierite"
+      ]
+    },
+    {
+      "canonical_key": "$haematite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Haematite"
+      ]
+    },
+    {
+      "canonical_key": "$haidneblackbrew_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Haiden Black Brew"
+      ]
+    },
+    {
+      "canonical_key": "$harmasilversearum_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Harma Silver Sea Rum"
+      ]
+    },
+    {
+      "canonical_key": "$havasupaidreamcatcher_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Havasupai Dream Catcher"
+      ]
+    },
+    {
+      "canonical_key": "$hazardousenvironmentsuits_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "H.E. Suits"
+      ]
+    },
+    {
+      "canonical_key": "$heatsinkinterlink_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Heatsink Interlink"
+      ]
+    },
+    {
+      "canonical_key": "$heliostaticfurnaces_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Microbial Furnaces"
+      ]
+    },
+    {
+      "canonical_key": "$helium3_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Helium-3"
+      ]
+    },
+    {
+      "canonical_key": "$helium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Helium"
+      ]
+    },
+    {
+      "canonical_key": "$helvetitjpearls_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Helvetitj Pearls"
+      ]
+    },
+    {
+      "canonical_key": "$hip10175bushmeat_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "HIP 10175 Bush Meat"
+      ]
+    },
+    {
+      "canonical_key": "$hip41181squid_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "HIP Proto-Squid"
+      ]
+    },
+    {
+      "canonical_key": "$hnshockmount_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "HN Shock Mount"
+      ]
+    },
+    {
+      "canonical_key": "$holvaduellingblades_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Holva Duelling Blades"
+      ]
+    },
+    {
+      "canonical_key": "$hr7221wheat_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "HR 7221 Wheat"
+      ]
+    },
+    {
+      "canonical_key": "$hydrogenfuel_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Hydrogen Fuel"
+      ]
+    },
+    {
+      "canonical_key": "$hydrogenperoxide_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Hydrogen Peroxide"
+      ]
+    },
+    {
+      "canonical_key": "$indibourbon_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Indi Bourbon"
+      ]
+    },
+    {
+      "canonical_key": "$indite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Indite"
+      ]
+    },
+    {
+      "canonical_key": "$indium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Indium"
+      ]
+    },
+    {
+      "canonical_key": "$insulatingmembrane_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Insulating Membrane"
+      ]
+    },
+    {
+      "canonical_key": "$iondistributor_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ion Distributor"
+      ]
+    },
+    {
+      "canonical_key": "$iridium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Iridium"
+      ]
+    },
+    {
+      "canonical_key": "$jadeite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Jadeite"
+      ]
+    },
+    {
+      "canonical_key": "$jaquesquinentianstill_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Jaques Quinentian Still"
+      ]
+    },
+    {
+      "canonical_key": "$jaradharrepuzzlebox_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Jaradharre Puzzle Box"
+      ]
+    },
+    {
+      "canonical_key": "$jarouarice_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Jaroua Rice"
+      ]
+    },
+    {
+      "canonical_key": "$jotunmookah_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Jotun Mookah"
+      ]
+    },
+    {
+      "canonical_key": "$kachiriginleaches_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Kachirigin Filter Leeches"
+      ]
+    },
+    {
+      "canonical_key": "$kamitracigars_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Kamitra Cigars"
+      ]
+    },
+    {
+      "canonical_key": "$kamorinhistoricweapons_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Kamorin Historic Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$karetiicouture_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Karetii Couture"
+      ]
+    },
+    {
+      "canonical_key": "$karsukilocusts_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Karsuki Locusts"
+      ]
+    },
+    {
+      "canonical_key": "$kinagoinstruments_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Kinago Violins"
+      ]
+    },
+    {
+      "canonical_key": "$konggaale_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Kongga Ale"
+      ]
+    },
+    {
+      "canonical_key": "$korrokungpellets_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Koro Kung Pellets"
+      ]
+    },
+    {
+      "canonical_key": "$landmines_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Landmines"
+      ]
+    },
+    {
+      "canonical_key": "$lanthanum_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lanthanum"
+      ]
+    },
+    {
+      "canonical_key": "$largeexplorationdatacash_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Large Survey Data Cache"
+      ]
+    },
+    {
+      "canonical_key": "$lavianbrandy_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lavian Brandy"
+      ]
+    },
+    {
+      "canonical_key": "$leather_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Leather"
+      ]
+    },
+    {
+      "canonical_key": "$leestianeviljuice_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Leestian Evil Juice"
+      ]
+    },
+    {
+      "canonical_key": "$lepidolite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lepidolite"
+      ]
+    },
+    {
+      "canonical_key": "$lftvoidextractcoffee_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Void Extract Coffee"
+      ]
+    },
+    {
+      "canonical_key": "$liquidoxygen_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Liquid oxygen"
+      ]
+    },
+    {
+      "canonical_key": "$liquor_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Liquor"
+      ]
+    },
+    {
+      "canonical_key": "$lithium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lithium"
+      ]
+    },
+    {
+      "canonical_key": "$lithiumhydroxide_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lithium Hydroxide"
+      ]
+    },
+    {
+      "canonical_key": "$livehecateseaworms_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Live Hecate Sea Worms"
+      ]
+    },
+    {
+      "canonical_key": "$lowtemperaturediamond_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Low Temp. Diamonds"
+      ]
+    },
+    {
+      "canonical_key": "$ltthypersweet_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "LTT Hyper Sweet"
+      ]
+    },
+    {
+      "canonical_key": "$m3_tissuesample_membrane_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Membrane"
+      ]
+    },
+    {
+      "canonical_key": "$m3_tissuesample_mycelium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Mycelium"
+      ]
+    },
+    {
+      "canonical_key": "$m3_tissuesample_spores_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Spores"
+      ]
+    },
+    {
+      "canonical_key": "$m_tissuesample_fluid_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Fluid"
+      ]
+    },
+    {
+      "canonical_key": "$m_tissuesample_nerves_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Brain Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$m_tissuesample_soft_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mollusc Soft Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$magnesite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Magnesite"
+      ]
+    },
+    {
+      "canonical_key": "$magneticemittercoil_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Magnetic Emitter Coil"
+      ]
+    },
+    {
+      "canonical_key": "$marinesupplies_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Marine Equipment"
+      ]
+    },
+    {
+      "canonical_key": "$mechucoshightea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mechucos High Tea"
+      ]
+    },
+    {
+      "canonical_key": "$medbstarlube_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Medb Starlube"
+      ]
+    },
+    {
+      "canonical_key": "$medicaldiagnosticequipment_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Medical Diagnostic Equipment"
+      ]
+    },
+    {
+      "canonical_key": "$metaalloys_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Meta-Alloys"
+      ]
+    },
+    {
+      "canonical_key": "$methaneclathrate_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Methane Clathrate"
+      ]
+    },
+    {
+      "canonical_key": "$methanolmonohydratecrystals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Methanol Monohydrate Crystals"
+      ]
+    },
+    {
+      "canonical_key": "$microcontrollers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Micro Controllers"
+      ]
+    },
+    {
+      "canonical_key": "$militarygradefabrics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Military Grade Fabrics"
+      ]
+    },
+    {
+      "canonical_key": "$mineralextractors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mineral Extractors"
+      ]
+    },
+    {
+      "canonical_key": "$mineraloil_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mineral Oil"
+      ]
+    },
+    {
+      "canonical_key": "$modularterminals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Modular Terminals"
+      ]
+    },
+    {
+      "canonical_key": "$moissanite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Moissanite"
+      ]
+    },
+    {
+      "canonical_key": "$mokojingbeastfeast_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mokojing Beast Feast"
+      ]
+    },
+    {
+      "canonical_key": "$momusbogspaniel_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Momus Bog Spaniel"
+      ]
+    },
+    {
+      "canonical_key": "$monazite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Monazite"
+      ]
+    },
+    {
+      "canonical_key": "$mukusubiichitinos_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mukusubii Chitin-os"
+      ]
+    },
+    {
+      "canonical_key": "$mulachigiantfungus_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mulachi Giant Fungus"
+      ]
+    },
+    {
+      "canonical_key": "$musgravite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Musgravite"
+      ]
+    },
+    {
+      "canonical_key": "$mutomimager_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Muon Imager"
+      ]
+    },
+    {
+      "canonical_key": "$mysteriousidol_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Mysterious Idol"
+      ]
+    },
+    {
+      "canonical_key": "$nanobreakers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Nanobreakers"
+      ]
+    },
+    {
+      "canonical_key": "$nanomedicines_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Nanomedicines"
+      ]
+    },
+    {
+      "canonical_key": "$naturalfabrics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Natural Fabrics"
+      ]
+    },
+    {
+      "canonical_key": "$neofabricinsulation_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Neofabric Insulation"
+      ]
+    },
+    {
+      "canonical_key": "$neritusberries_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Neritus Berries"
+      ]
+    },
+    {
+      "canonical_key": "$nerveagents_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Nerve Agents"
+      ]
+    },
+    {
+      "canonical_key": "$ngadandarifireopals_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ngadandari Fire Opals"
+      ]
+    },
+    {
+      "canonical_key": "$ngunamodernantiques_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Nguna Modern Antiques"
+      ]
+    },
+    {
+      "canonical_key": "$njangarisaddles_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Njangari Saddles"
+      ]
+    },
+    {
+      "canonical_key": "$noneuclidianexotanks_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Non Euclidian Exotanks"
+      ]
+    },
+    {
+      "canonical_key": "$nonlethalweapons_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Non-Lethal Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$ochoengchillies_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ochoeng Chillies"
+      ]
+    },
+    {
+      "canonical_key": "$olivine_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Olivine"
+      ]
+    },
+    {
+      "canonical_key": "$onionheadb_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Onionhead Beta Strain"
+      ]
+    },
+    {
+      "canonical_key": "$onionheadc_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Onionhead Gamma Strain"
+      ]
+    },
+    {
+      "canonical_key": "$opal_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Void Opal"
+      ]
+    },
+    {
+      "canonical_key": "$ophiuchiexinoartefacts_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ophiuch Exino Artefacts"
+      ]
+    },
+    {
+      "canonical_key": "$orrerianviciousbrew_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Orrerian Vicious Brew"
+      ]
+    },
+    {
+      "canonical_key": "$osmium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Osmium"
+      ]
+    },
+    {
+      "canonical_key": "$p_particulatesample_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Anomaly Particles"
+      ]
+    },
+    {
+      "canonical_key": "$painite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Painite"
+      ]
+    },
+    {
+      "canonical_key": "$palladium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Palladium"
+      ]
+    },
+    {
+      "canonical_key": "$pantaaprayersticks_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pantaa Prayer Sticks"
+      ]
+    },
+    {
+      "canonical_key": "$performanceenhancers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Performance Enhancers"
+      ]
+    },
+    {
+      "canonical_key": "$periclasedunite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Periclase Dunite"
+      ]
+    },
+    {
+      "canonical_key": "$personalgifts_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Festive Gifts"
+      ]
+    },
+    {
+      "canonical_key": "$personalweapons_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Personal Weapons"
+      ]
+    },
+    {
+      "canonical_key": "$pesticides_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pesticides"
+      ]
+    },
+    {
+      "canonical_key": "$platinum_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Platinum"
+      ]
+    },
+    {
+      "canonical_key": "$platinumaloy_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Platinum Alloy"
+      ]
+    },
+    {
+      "canonical_key": "$polymers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Polymers"
+      ]
+    },
+    {
+      "canonical_key": "$powerconverter_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Power Converter"
+      ]
+    },
+    {
+      "canonical_key": "$powergenerators_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Power Generators"
+      ]
+    },
+    {
+      "canonical_key": "$powergridassembly_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Energy Grid Assembly"
+      ]
+    },
+    {
+      "canonical_key": "$powertransferconduits_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Power Transfer Bus"
+      ]
+    },
+    {
+      "canonical_key": "$praseodymium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Praseodymium"
+      ]
+    },
+    {
+      "canonical_key": "$preciousgems_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Precious Gems"
+      ]
+    },
+    {
+      "canonical_key": "$progenitorcells_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Progenitor Cells"
+      ]
+    },
+    {
+      "canonical_key": "$pyrophyllite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pyrophyllite"
+      ]
+    },
+    {
+      "canonical_key": "$quartzpyroxenite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Quartz Pyroxenite"
+      ]
+    },
+    {
+      "canonical_key": "$radiationbaffle_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Radiation Baffle"
+      ]
+    },
+    {
+      "canonical_key": "$rajukrustoves_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rajukru Multi-Stoves"
+      ]
+    },
+    {
+      "canonical_key": "$rapabaosnakeskins_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rapa Bao Snake Skins"
+      ]
+    },
+    {
+      "canonical_key": "$reactivearmour_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Reactive Armour"
+      ]
+    },
+    {
+      "canonical_key": "$reinforcedmountingplate_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Reinforced Mounting Plate"
+      ]
+    },
+    {
+      "canonical_key": "$resonatingseparators_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Resonating Separators"
+      ]
+    },
+    {
+      "canonical_key": "$rhodplumsite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rhodplumsite"
+      ]
+    },
+    {
+      "canonical_key": "$robotics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Robotics"
+      ]
+    },
+    {
+      "canonical_key": "$rockforthfertiliser_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rockforth Fertiliser"
+      ]
+    },
+    {
+      "canonical_key": "$ruby_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Ruby"
+      ]
+    },
+    {
+      "canonical_key": "$rusanioldsmokey_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rusani Old Smokey"
+      ]
+    },
+    {
+      "canonical_key": "$rutile_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rutile"
+      ]
+    },
+    {
+      "canonical_key": "$s6_tissuesample_cells_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Outer Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$s6_tissuesample_coenosarc_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Shell Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$s6_tissuesample_mesoglea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Mesoglea"
+      ]
+    },
+    {
+      "canonical_key": "$s9_tissuesample_shell_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$s_tissuesample_cells_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Core Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$s_tissuesample_core_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Surface Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$s_tissuesample_surface_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Pod Dead Tissue"
+      ]
+    },
+    {
+      "canonical_key": "$samarium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Samarium"
+      ]
+    },
+    {
+      "canonical_key": "$sanumameat_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Sanuma Decorative Meat"
+      ]
+    },
+    {
+      "canonical_key": "$sap8corecontainer_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "SAP 8 Core Container"
+      ]
+    },
+    {
+      "canonical_key": "$sapphire_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Sapphire"
+      ]
+    },
+    {
+      "canonical_key": "$saxonwine_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Saxon Wine"
+      ]
+    },
+    {
+      "canonical_key": "$scientificresearch_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Scientific Research"
+      ]
+    },
+    {
+      "canonical_key": "$scientificsamples_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Scientific Samples"
+      ]
+    },
+    {
+      "canonical_key": "$scrap_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Scrap"
+      ]
+    },
+    {
+      "canonical_key": "$semiconductors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Semiconductors"
+      ]
+    },
+    {
+      "canonical_key": "$serendibite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Serendibite"
+      ]
+    },
+    {
+      "canonical_key": "$shanscharisorchid_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Shan's Charis Orchid"
+      ]
+    },
+    {
+      "canonical_key": "$silver_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Silver"
+      ]
+    },
+    {
+      "canonical_key": "$skimercomponents_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Skimmer Components"
+      ]
+    },
+    {
+      "canonical_key": "$smallexplorationdatacash_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Small Survey Data Cache"
+      ]
+    },
+    {
+      "canonical_key": "$soontillrelics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Soontill Relics"
+      ]
+    },
+    {
+      "canonical_key": "$sothiscrystallinegold_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Sothis Crystalline Gold"
+      ]
+    },
+    {
+      "canonical_key": "$spacepioneerrelics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Space Pioneer Relics"
+      ]
+    },
+    {
+      "canonical_key": "$steel_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Steel"
+      ]
+    },
+    {
+      "canonical_key": "$structuralregulators_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Structural Regulators"
+      ]
+    },
+    {
+      "canonical_key": "$superconductors_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Superconductors"
+      ]
+    },
+    {
+      "canonical_key": "$surfacestabilisers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Surface Stabilisers"
+      ]
+    },
+    {
+      "canonical_key": "$survivalequipment_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Survival Equipment"
+      ]
+    },
+    {
+      "canonical_key": "$syntheticfabrics_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Synthetic Fabrics"
+      ]
+    },
+    {
+      "canonical_key": "$syntheticmeat_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Synthetic Meat"
+      ]
+    },
+    {
+      "canonical_key": "$syntheticreagents_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Synthetic Reagents"
+      ]
+    },
+    {
+      "canonical_key": "$taaffeite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Taaffeite"
+      ]
+    },
+    {
+      "canonical_key": "$tacticaldata_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tactical Data"
+      ]
+    },
+    {
+      "canonical_key": "$tanmarktranquiltea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tanmark Tranquil Tea"
+      ]
+    },
+    {
+      "canonical_key": "$tantalum_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tantalum"
+      ]
+    },
+    {
+      "canonical_key": "$taurichimes_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tauri Chimes"
+      ]
+    },
+    {
+      "canonical_key": "$tea_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tea"
+      ]
+    },
+    {
+      "canonical_key": "$telemetrysuite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Telemetry Suite"
+      ]
+    },
+    {
+      "canonical_key": "$terrainenrichmentsystems_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Land Enrichment Systems"
+      ]
+    },
+    {
+      "canonical_key": "$thallium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thallium"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidbonefragments_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Bone Fragments"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidcystspecimen_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Cyst Specimen"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidgeneratortissuesample_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Caustic Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidheart_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Heart"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidorgansample_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Organ Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidscouttissuesample_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Scout Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype10a_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Maw Deep Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype10b_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Maw Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype10c_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Maw Partial Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype1_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Cyclops Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype2_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Basilisk Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype3_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Medusa Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype4_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Hydra Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype5_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Orthrus Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype6_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Glaive Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype7_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Scythe Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype9a_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Deep Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype9b_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtissuesampletype9c_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Partial Tissue Sample"
+      ]
+    },
+    {
+      "canonical_key": "$thargoidtitandrivecomponent_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titan Drive Component"
+      ]
+    },
+    {
+      "canonical_key": "$thehuttonmug_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "The Hutton Mug"
+      ]
+    },
+    {
+      "canonical_key": "$thermalcoolingunits_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thermal Cooling Units"
+      ]
+    },
+    {
+      "canonical_key": "$thorium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thorium"
+      ]
+    },
+    {
+      "canonical_key": "$thortveitite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thortveitite"
+      ]
+    },
+    {
+      "canonical_key": "$thrutiscream_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thrutis Cream"
+      ]
+    },
+    {
+      "canonical_key": "$tiegfriessynthsilk_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tiegfries Synth Silk"
+      ]
+    },
+    {
+      "canonical_key": "$timecapsule_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Time Capsule"
+      ]
+    },
+    {
+      "canonical_key": "$tiolcewaste2pasteunits_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tiolce Waste2Paste Units"
+      ]
+    },
+    {
+      "canonical_key": "$titanium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Titanium"
+      ]
+    },
+    {
+      "canonical_key": "$tobacco_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tobacco"
+      ]
+    },
+    {
+      "canonical_key": "$toxandjivirocide_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Toxandji Virocide"
+      ]
+    },
+    {
+      "canonical_key": "$transgeniconionhead_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Lucan Onionhead"
+      ]
+    },
+    {
+      "canonical_key": "$tritium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Tritium"
+      ]
+    },
+    {
+      "canonical_key": "$unknownartifact2_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Probe"
+      ]
+    },
+    {
+      "canonical_key": "$unknownartifact3_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Link"
+      ]
+    },
+    {
+      "canonical_key": "$unknownartifact_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Sensor"
+      ]
+    },
+    {
+      "canonical_key": "$unknownbiologicalmatter_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Biological Matter"
+      ]
+    },
+    {
+      "canonical_key": "$unknownmineral_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Impure Spire Mineral"
+      ]
+    },
+    {
+      "canonical_key": "$unknownrefinedmineral_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Semi-Refined Spire Mineral"
+      ]
+    },
+    {
+      "canonical_key": "$unknownresin_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Resin"
+      ]
+    },
+    {
+      "canonical_key": "$unknownsack_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Protective Membrane Scrap"
+      ]
+    },
+    {
+      "canonical_key": "$unknowntechnologysamples_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Thargoid Technology Samples"
+      ]
+    },
+    {
+      "canonical_key": "$unocuppiedescapepod_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Unoccupied Escape Pod"
+      ]
+    },
+    {
+      "canonical_key": "$unstabledatacore_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Unstable Data Core"
+      ]
+    },
+    {
+      "canonical_key": "$uraninite_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Uraninite"
+      ]
+    },
+    {
+      "canonical_key": "$uranium_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Uranium"
+      ]
+    },
+    {
+      "canonical_key": "$usscargorareartwork_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Rare Artwork"
+      ]
+    },
+    {
+      "canonical_key": "$uszaiantreegrub_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Uszaian Tree Grub"
+      ]
+    },
+    {
+      "canonical_key": "$utgaroarmillenialeggs_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Utgaroar Millennial Eggs"
+      ]
+    },
+    {
+      "canonical_key": "$uzumokulowgwings_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Uzumoku Low-G Wings"
+      ]
+    },
+    {
+      "canonical_key": "$vanayequirhinofur_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Vanayequi Ceratomorpha Fur"
+      ]
+    },
+    {
+      "canonical_key": "$vegaslimweed_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Vega Slimweed"
+      ]
+    },
+    {
+      "canonical_key": "$vherculisbodyrub_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "V Herculis Body Rub"
+      ]
+    },
+    {
+      "canonical_key": "$vidavantianlace_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Vidavantian Lace"
+      ]
+    },
+    {
+      "canonical_key": "$volkhabbeedrones_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Volkhab Bee Drones"
+      ]
+    },
+    {
+      "canonical_key": "$water_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Water"
+      ]
+    },
+    {
+      "canonical_key": "$waterpurifiers_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Water Purifiers"
+      ]
+    },
+    {
+      "canonical_key": "$watersofshintara_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "The Waters Of Shintara"
+      ]
+    },
+    {
+      "canonical_key": "$wheemetewheatcakes_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Wheemete Wheat Cakes"
+      ]
+    },
+    {
+      "canonical_key": "$wine_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Wine"
+      ]
+    },
+    {
+      "canonical_key": "$witchhaulkobebeef_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Witchhaul Kobe Beef"
+      ]
+    },
+    {
+      "canonical_key": "$wulpahyperboresystems_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Wulpa Hyperbore Systems"
+      ]
+    },
+    {
+      "canonical_key": "$wuthielokufroth_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Wuthielo Ku Froth"
+      ]
+    },
+    {
+      "canonical_key": "$xihecompanions_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Xihe Biomorphic Companions"
+      ]
+    },
+    {
+      "canonical_key": "$yasokondileaf_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Yaso Kondi Leaf"
+      ]
+    },
+    {
+      "canonical_key": "$zeesszeantglue_name;",
+      "token_kind": "dollar_token",
+      "count": 1,
+      "localised_values": [
+        "Zeessze Ant Grub Glue"
+      ]
+    }
+  ]
+}

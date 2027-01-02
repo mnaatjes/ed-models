@@ -25,3 +25,9 @@ sources:
         repo: https://github.com/mnaatjes/EDMarketConnector
         ref: 6441389a740cb04d99842f9db75d36df405d2c1d
     output_ir: data/derived/catalogs/models.json
+
+  localisation:
+    source_type: multi_source_localisation
+    enabled: true
+    seed_path: data/seed/canonical_key_catalog.json
+    output_ir: data/derived/catalogs/localisation.json
