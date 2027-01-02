@@ -23,3 +23,4 @@ This directory maintains immutable Architectural Decision Records (ADRs) conform
 * [ADR 0006: Factions BGS and Interop Domain Models Architecture](file:///home/michael/src/github.com/mnaatjes/ed-models/architecture/adr/0006_factions_bgs_and_interop_domain_models.md)
 * [ADR 0007: Driving Facade Capability Boundaries and Method Taxonomy](file:///home/michael/src/github.com/mnaatjes/ed-models/architecture/adr/0007_driving_facade_capability_boundaries_and_method_taxonomy.md)
 * [ADR 0008: Bitfield Unpacking, Status Flag Evaluation, and Domain Model Hydration](file:///home/michael/src/github.com/mnaatjes/ed-models/architecture/adr/0008_bitfield_unpacking_status_flag_evaluation_and_domain_hydration.md)
+* [ADR 0009: Canonical Key Localisation Catalog and Resolution in ed-models](file:///home/michael/src/github.com/mnaatjes/ed-models/architecture/adr/0009_canonical_key_localisation_catalog_and_resolution.md)
